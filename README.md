@@ -56,7 +56,7 @@
     </tr>
     <tr>
       <td><b>Database &amp; Cloud</b></td>
-      <td>MongoDB, Graphql, Supabase, Firebase, Azure, DigitalOcean, Render, Heroku, Cloudinary</td>
+      <td>MongoDB, PostgreSQL, Supabase, Firebase, Azure, DigitalOcean, Render, Heroku, Cloudinary</td>
     </tr>
     <tr>
       <td><b>AI &amp; Automation</b></td>
